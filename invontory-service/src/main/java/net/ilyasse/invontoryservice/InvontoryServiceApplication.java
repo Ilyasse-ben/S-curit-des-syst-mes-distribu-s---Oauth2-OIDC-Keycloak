@@ -5,6 +5,7 @@ import net.ilyasse.invontoryservice.repository.ProductRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.Bean;
 
 @SpringBootApplication
 public class InvontoryServiceApplication {
@@ -12,7 +13,7 @@ public class InvontoryServiceApplication {
     public static void main(String[] args) {
         SpringApplication.run(InvontoryServiceApplication.class, args);
     }
-
+    @Bean
     CommandLineRunner commandLineRunner(ProductRepository productRepository){
         return args -> {
             productRepository.save(Product.builder().name("PC").price(4000).quantity(5).build());
