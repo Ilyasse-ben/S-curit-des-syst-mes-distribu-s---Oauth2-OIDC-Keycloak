@@ -1,0 +1,8 @@
+package net.ilyasse.invontoryservice.repository;
+
+import net.ilyasse.invontoryservice.entites.Product;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ProductRepository extends JpaRepository<Product,Long> {
+
+}
